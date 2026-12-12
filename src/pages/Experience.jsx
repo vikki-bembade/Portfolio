@@ -5,12 +5,22 @@ const Experience = () => {
     {
       title: 'Trainee – Software Developer',
       company: 'Ecartes Technology Pvt. Ltd.',
-      type: 'Full-time / Trainee',
+      type: 'Trainee',
       location: 'Mahape, Navi Mumbai, Maharashtra, India',
-      date: '1 August 2026 – Present',
-      current: 'CURRENT POSITION',
+      date: '1 August 2026 – 10 September 2026',
+      current: '',
       description:
         'Currently working as a Trainee Software Developer at Ecartes Technology Pvt. Ltd., gaining hands-on experience in professional software development, application development workflows, debugging, and software engineering practices.'
+    },
+    {
+      title: 'Implementation and technical support engineer Trainee',
+      company: 'Emsphere Technology Pvt. Ltd.',
+      type: 'Trainee',
+      location: 'Baner, pune, Maharashtra, India',
+      date: '15 sep 2026 – Present',
+      current: 'CURRENT POSITION',
+      description:
+        'Currently working as a Trainee Implementation and Technical Support Engineer at Emsphere Technology Pvt. Ltd., gaining hands-on experience in professional software development, application development workflows, debugging, and software engineering practices.'
     }
   ]
 
