@@ -12,7 +12,7 @@ const projects = [
         img : rating,
         description: 'Built a Store Rating Application using React, Node.js, Express.js, JavaScript, and Neon PostgreSQL, enabling users to rate stores and manage reviews through a responsive web interface.',
         technologies: ['React.js', 'Tailwind CSS', 'JavaScript', 'Express.js', 'Node.js', 'Neon PostgreSQL'],
-        link: 'https://roxiler-systems-frontend-pi.vercel.app/'
+        link: 'https://roxiler-systems-ivory.vercel.app/'
     },
     {
         name: 'Career App',
