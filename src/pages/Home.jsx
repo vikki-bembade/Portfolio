@@ -1,8 +1,8 @@
 import React from 'react'
-import Viki_Bembade from '../assets/Viki_Bembade.pdf'
 import ProfileImg from '../assets/profile.png'
 import Linkes from '../componant/Linkes'
 import { TypeAnimation } from 'react-type-animation'
+import { resumeUrl } from '../data/resume'
 
 const Home = () => {
   return (
@@ -45,7 +45,7 @@ const Home = () => {
 
             <div className="flex flex-wrap gap-4">
               <a
-                href={Viki_Bembade}
+                href={resumeUrl}
                 download
                 style={{ backgroundColor: 'var(--button-bg)' }}
                 className="inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold text-white transition hover:opacity-90"

@@ -6,6 +6,7 @@ import Education from './pages/Education'
 import Skills from './pages/Skills'
 import Projects from './pages/Projects'
 import Courses from './pages/Courses'
+import Resume from './pages/Resume'
 import './App.css'
 import Contact from './pages/Contact'
 import Footer from './componant/Footer'
@@ -23,6 +24,7 @@ const App = () => {
         <Skills />
         <Projects />
         <Courses />
+        <Resume />
         <Contact />
       </main>
       <Footer />

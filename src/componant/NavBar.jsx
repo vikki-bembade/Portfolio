@@ -18,6 +18,7 @@ const NavBar = () => {
           <a href="#skills" style={{ color: 'var(--text-secondary)' }} className="transition-all duration-200 hover:opacity-80 hover:scale-105">Skills</a>
           <a href="#projects" style={{ color: 'var(--text-secondary)' }} className="transition-all duration-200 hover:opacity-80 hover:scale-105">Projects</a>
           <a href="#courses" style={{ color: 'var(--text-secondary)' }} className="transition-all duration-200 hover:opacity-80 hover:scale-105">Courses</a>
+          <a href="#resume" style={{ color: 'var(--text-secondary)' }} className="transition-all duration-200 hover:opacity-80 hover:scale-105">Resume</a>
           <a href="#contact" style={{ color: 'var(--text-secondary)' }} className="transition-all duration-200 hover:opacity-80 hover:scale-105">Contact</a>
           <button
             onClick={toggleTheme}
